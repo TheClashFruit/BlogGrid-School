@@ -1,0 +1,271 @@
+/* ALAPÉRTELMEZETT STÍLUSOK - NE MÓDOSÍTSD! */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* FELADAT 1: HEADER STÍLUSOK */
+/* TODO: A header-t alakítsd át navigációs sávvá:
+    - Háttérszín: #2c3e50
+    - Magasság: 80px
+    - Flexbox layout használata
+    - Elemek középre igazítása */
+header {
+  /* ITT ÍRD A KÓDOT */
+  background: #2c3e50;
+
+  height: 80px;
+}
+
+header .container {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  height: 100%;
+}
+
+/* FELADAT 2: LOGO STÍLUSOK */
+/* TODO: A logót alakítsd át:
+    - Szín: fehér
+    - Betűméret: 24px
+    - Félkövér betűtípus */
+.logo {
+  /* ITT ÍRD A KÓDOT */
+  color: white;
+
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* FELADAT 3: NAVIGÁCIÓ STÍLUSOK */
+/* TODO: A navigációs menüt alakítsd át:
+    - Lista stílusok eltávolítása
+    - Flexbox layout
+    - Elemek közötti távolság: 30px */
+nav ul {
+  /* ITT ÍRD A KÓDOT */
+  display: flex;
+
+  flex-direction: row;
+  gap: 30px;
+
+  list-style: none;
+}
+
+nav li {
+  /* ITT ÍRD A KÓDOT */
+}
+
+/* FELADAT 4: NAVIGÁCIÓS LINKEK */
+/* TODO: A linkeket alakítsd át:
+    - Szín: fehér
+    - Szöveg dekoráció eltávolítása
+    - Hover effekt: #3498db szín */
+nav a {
+  /* ITT ÍRD A KÓDOT */
+  color: white;
+
+  text-decoration: none;
+}
+
+nav a:hover {
+  /* ITT ÍRD A KÓDOT */
+  color: #3498db;
+}
+
+/* FELADAT 5: HERO SZEKCIÓ */
+/* TODO: A hero szekciót alakítsd át:
+    - Háttér gradiens: #3498db-től #2980b9-ig
+    - Magasság: 400px
+    - Flexbox középre igazítás
+    - Szöveg középre igazítása */
+.hero {
+  /* ITT ÍRD A KÓDOT */
+  background: linear-gradient(#3498db, #2980b9);
+
+  height: 400px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* FELADAT 6: HERO SZÖVEG */
+/* TODO: A hero szöveget alakítsd át:
+    - h1: fehér szín, 48px méret
+    - p: fehér szín, 18px méret, 20px margó felül */
+.hero h1 {
+  /* ITT ÍRD A KÓDOT */
+
+  color: white;
+  font-size: 48px;
+}
+
+.hero p {
+  /* ITT ÍRD A KÓDOT */
+  color: white;
+  font-size: 18px;
+
+  margin-top: 20px;
+}
+
+/* FELADAT 7: CONTAINER */
+/* TODO: A konténert alakítsd át:
+    - Maximum szélesség: 1200px
+    - Középre igazítás margin auto-val
+    - Padding: 20px */
+.container {
+  /* ITT ÍRD A KÓDOT */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* FELADAT 8: BLOG GRID */
+/* TODO: A blog grid-et alakítsd át:
+    - CSS Grid layout
+    - 3 oszlop egyenlő szélességgel
+    - Elemek közötti távolság: 30px
+    - Felső margó: 50px */
+.blog-grid {
+  /* ITT ÍRD A KÓDOT */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+
+  margin-top: 50px;
+}
+
+/* FELADAT 9: BLOG KÁRTYÁK */
+/* TODO: A blog kártyákat alakítsd át:
+    - Háttérszín: fehér
+    - Árnyék: 0 4px 6px rgba(0,0,0,0.1)
+    - Lekerekített sarkok: 8px
+    - Átmenet az árnyékhoz: 0.3s */
+.blog-card {
+  /* ITT ÍRD A KÓDOT */
+  background: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  transition: box-shadow 0.3s;
+}
+
+/* FELADAT 10: KÁRTYA HOVER EFFEKT */
+/* TODO: Hover effektet adj a kártyákhoz:
+    - Felemelkedés: translateY(-5px)
+    - Erősebb árnyék: 0 8px 15px rgba(0,0,0,0.2) */
+.blog-card:hover {
+  /* ITT ÍRD A KÓDOT */
+  transform: translateY(-5px);
+
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* FELADAT 11: KÁRTYA KÉPEK */
+/* TODO: A kártya képeket alakítsd át:
+    - Teljes szélesség
+    - Magasság: 200px
+    - Objektum illesztés: cover
+    - Felső sarkok lekerekítése: 8px */
+.blog-card img {
+  /* ITT ÍRD A KÓDOT */
+  width: 100%;
+  height: 200px;
+
+  object-fit: cover;
+
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+/* FELADAT 12: KÁRTYA TARTALOM */
+/* TODO: A kártya tartalmat alakítsd át:
+    - Padding: 20px */
+.blog-card-content {
+  /* ITT ÍRD A KÓDOT */
+  padding: 20px;
+}
+
+/* FELADAT 13: KÁRTYA CÍMEK */
+/* TODO: A kártya címeket alakítsd át:
+    - Szín: #2c3e50
+    - Alsó margó: 10px */
+.blog-card h3 {
+  /* ITT ÍRD A KÓDOT */
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* FELADAT 14: FOOTER */
+/* TODO: A footer-t alakítsd át:
+    - Háttérszín: #34495e
+    - Szín: fehér
+    - Szöveg középre igazítása
+    - Padding: 30px 0
+    - Felső margó: 50px */
+footer {
+  /* ITT ÍRD A KÓDOT */
+  background: #34495e;
+  color: white;
+
+  padding: 30px;
+
+  margin-top: 50px;
+
+  text-align: center;
+}
+
+/* BÓNUSZ FELADAT 15: RESZPONZÍV DESIGN */
+/* TODO: Média query 768px alatt:
+    - Blog grid: 1 oszlop
+    - Hero h1: 36px
+    - Nav elemek: függőleges elrendezés */
+@media (max-width: 768px) {
+  /* ITT ÍRD A KÓDOT */
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    height: fit-content;
+  }
+
+  header .container {
+    flex-direction: column;
+
+    padding: 20px;
+  }
+
+  header .container .logo {
+    margin-bottom: 8px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+}
